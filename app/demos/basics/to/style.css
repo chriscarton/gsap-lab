@@ -1,0 +1,19 @@
+[data-example="basics/to"] .demo-to-stage {
+    display: flex;
+    min-height: 16rem;
+    align-items: center;
+    overflow: hidden;
+}
+
+[data-example="basics/to"] .demo-to-box {
+    display: flex;
+    width: 6rem;
+    height: 6rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    background: #7c3aed;
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 20px 30px rgb(76 29 149 / 30%);
+}
